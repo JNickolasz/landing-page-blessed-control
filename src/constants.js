@@ -10,9 +10,9 @@
 // links apk
 /**
  * ID do arquivo instalador do APK hospedado no Google Drive.
- * Ao atualizar o APK no Google Drive, basta alterar este ID aqui.
+ * Ao atualizar o APK no Google Drive, basta alterar este ID aqui!!
  */
-const GOOGLE_DRIVE_FILE_ID = "1CoO5t06XsM85kXzjgzC8X0CQ7b_NOQ1t";
+const GOOGLE_DRIVE_FILE_ID = "1KiieDsgq88wj0r2TIx2LIEcY5Z23UY4v";
 
 /**
  * URL de visualização / compartilhamento padrão do Google Drive
@@ -47,10 +47,10 @@ const APK_DOWNLOAD_URL = GOOGLE_DRIVE_DIRECT_URL;
 
 // dados do aplicativo 
 const APP_NAME = "Blessed Control";
-const APP_VERSION = "v1.2.0";
-const APP_BUILD = "Build 2026.1 | Blessed OS";
-const APK_FILE_NAME = "app-blessed-control-v1.apk";
-const APK_SIZE = "~54.6 MB";
+const APP_VERSION = "v2.0.0";
+const APP_BUILD = "Build 2026.2 | Blessed OS";
+const APK_FILE_NAME = "app-blessed-control-v2.apk";
+const APK_SIZE = "~76.2 MB";
 const ANDROID_MIN_VERSION = "Android 8.0 ou superior";
 
 // informações institucionais da academia
