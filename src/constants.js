@@ -61,7 +61,7 @@ const LOGO_PATH = "media/screens/logo.webp";
 
 const SITE_TITLE = `${APP_NAME} | ${ACADEMY_NAME}`;
 const SITE_DESCRIPTION =
-  "Check-in rápido no tatame, acompanhamento de graduação e graus em tempo real, diário de técnicas e gestão completa para professores e atletas de alta performance.";
+  "Check-in no tatame via QR Code ou 1 toque, acompanhamento de graduação e graus no padrão CBJJ/IBJJF, agenda de treinos e gestão completa para alunos e professores da Blessed Academy.";
 
 const constants = {
   // Drive e download

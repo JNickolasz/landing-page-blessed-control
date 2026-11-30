@@ -2,53 +2,53 @@ const features = {
   aluno: [
     {
       icon: "qr_code_2",
-      title: "Mat Pass & QR Code Dinâmico",
+      title: "Check-in via QR Code ou 1 Toque",
       description:
-        "Check-in na catraca ou tablet em menos de 2 segundos. Sem filas na recepção.",
+        "Confirme sua presença lendo o QR Code da academia ou com 1 toque no app, conforme a regra configurada pelo professor.",
     },
     {
       icon: "trending_up",
-      title: "Termômetro de Graduação",
+      title: "Evolução, Radar & Conquistas",
       description:
-        "Acompanhe quantas aulas faltam para cada grau e saiba exatamente onde melhorar.",
+        "Acompanhe quantas aulas faltam para o próximo grau, mapa de frequência, avaliação em 5 fundamentos e medalhas.",
     },
     {
       icon: "schedule",
-      title: "Grade de Treinos & Vagas em Tempo Real",
+      title: "Agenda Semanal & Eventos",
       description:
-        "Reserve sua vaga nas aulas de Gi, No-Gi, Competição ou Open Mat com um toque.",
+        "Visualize as aulas da semana (Gi, No-Gi, Kids e Livre), agende sua vaga ou entre na lista de espera e confirme presença em eventos.",
     },
     {
-      icon: "auto_stories",
-      title: "Diário de Técnicas",
+      icon: "badge",
+      title: "Carteirinha Digital & Perfil",
       description:
-        "Acesso a vídeo-aulas da sua faixa com técnicas curriculares aprovadas pela matriz.",
+        "Credencial frente e verso com QR Code de matrícula, cálculo automático de categoria IBJJF por peso e contato de emergência.",
     },
   ],
   professor: [
     {
-      icon: "group",
-      title: "Lotação de Tatame em Tempo Real",
-      description:
-        "Monitore quem está no tatame agora e audite a presença com um simples scan.",
-    },
-    {
       icon: "checklist",
-      title: "Chamada em Lote Auditada",
+      title: "Chamada & Presença ao Vivo",
       description:
-        "Confirme a turma inteira em segundos e mantenha histórico seguro contra fraudes de presença.",
+        "Acompanhe os alunos confirmados na aula atual, abra a lista de chamada em lote e visualize gráficos de frequência.",
     },
     {
-      icon: "notification_important",
-      title: "Alerta Inteligente de Exame de Faixa",
+      icon: "workspace_premium",
+      title: "Prontos para Graduar",
       description:
-        "O app avisa quando o atleta atinge horas, presença e constância mínimas exigidas pela CBJJ.",
+        "O app destaca quem atingiu a meta de aulas por grau e o tempo na faixa para você promover graus ou faixas com 1 toque.",
     },
     {
       icon: "person_off",
-      title: "Radar Anti-Evasão",
+      title: "Acompanhamento de Ausentes",
       description:
-        "Notificação automática para alunos ausentes há mais de 14 dias para resgatar o atleta antes da desistência.",
+        "Identifique alunos sem treinar há mais de 14 dias e envie lembretes ou mensagens individuais direto pela ficha do atleta.",
+    },
+    {
+      icon: "tune",
+      title: "Gestão de Grade, Entrada & Avisos",
+      description:
+        "Aprove pedidos de entrada pelo código da academia, crie aulas fixas ou avulsas, agende eventos e dispare comunicados.",
     },
   ],
 };

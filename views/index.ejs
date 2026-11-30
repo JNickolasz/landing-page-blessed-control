@@ -560,7 +560,7 @@
                   <div class="flex items-center gap-2 sm:gap-space-sm min-w-0">
                     <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">admin_panel_settings</span>
                     <span class="font-label-lg text-xs sm:text-label-lg text-on-surface">
-                      Ferramentas Administrativas do Mestre (+<%= showcase.professorExtras.length %> telas: Matrícula, Nova Aula, Eventos, Regras e Credencial)
+                      Ferramentas Administrativas do Mestre (+<%= showcase.professorExtras.length %> telas: Entrada de Aluno, Nova Aula, Eventos, Regras e Perfil)
                     </span>
                   </div>
                   <span class="material-symbols-outlined text-primary transition-transform duration-200 faq-chevron shrink-0">expand_more</span>
@@ -762,7 +762,7 @@
             <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">SEM INTERMEDIÁRIOS OU BUROCRACIA</span>
             <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Baixe o Blessed Control App Diretamente</h2>
             <p class="font-body-md text-body-md text-on-surface-variant">
-              Instale em menos de 1 minuto no seu Android ou acesse via aplicativo web progressivo no seu iPhone.
+              Instale em menos de 1 minuto no seu dispositivo Android com o pacote oficial da academia.
             </p>
           </div>
 
@@ -777,7 +777,7 @@
                 </div>
                 <h3 class="font-headline-md text-headline-md font-bold text-on-surface">Download Direto APK</h3>
                 <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Pacote oficial assinado digitalmente para alunos e professores da Blessed Academy. Atualizações instantâneas de grade, check-in via QR Code e trilha técnica sem depender de filas de lojas.
+                  Pacote oficial assinado digitalmente para alunos e professores da Blessed Academy. Atualizações imediatas da grade de aulas, check-in no tatame e acompanhamento de graduação sem depender de filas de lojas.
                 </p>
                 <div class="flex flex-col gap-1.5 py-space-sm bg-surface-container-lowest p-space-sm rounded-lg border border-white/5">
                   <div class="flex justify-between font-body-sm text-body-sm">
@@ -841,7 +841,7 @@
                   <div>
                     <h4 class="font-label-lg text-label-lg text-on-surface">Pronto para Treinar</h4>
                     <p class="font-body-sm text-body-sm text-on-surface-variant">
-                      Abra o app, informe o e-mail cadastrado na Blessed Academy e faça seu check-in.
+                      Abra o app, entre na sua conta ou cadastre-se com o código da Blessed Academy.
                     </p>
                   </div>
                 </div>
@@ -854,11 +854,11 @@
                   <div class="w-12 h-12 rounded-xl bg-tertiary-container/20 text-tertiary flex items-center justify-center">
                     <span class="material-symbols-outlined text-[28px]">qr_code</span>
                   </div>
-                  <span class="px-space-sm py-1 rounded bg-surface-container-highest text-tertiary font-label-sm text-label-sm">IPHONE &amp; QR</span>
+                  <span class="px-space-sm py-1 rounded bg-surface-container-highest text-tertiary font-label-sm text-label-sm">QR CODE DIRETO</span>
                 </div>
-                <h3 class="font-headline-md text-headline-md font-bold text-on-surface">Acesso Instantâneo</h3>
+                <h3 class="font-headline-md text-headline-md font-bold text-on-surface">Baixar pela Câmera</h3>
                 <p class="font-body-sm text-body-sm text-on-surface-variant">
-                  Escaneie o QR Code abaixo com a câmera do celular para download direto ou use como PWA no Safari.
+                  Está no computador? Escaneie o QR Code abaixo com a câmera do seu celular Android para iniciar o download do APK.
                 </p>
               </div>
               <div class="my-space-sm bg-surface-container-lowest p-space-md rounded-xl flex flex-col items-center justify-center gap-space-xs border border-white/5">
@@ -875,7 +875,7 @@
               <div class="p-space-xs bg-surface-container-highest rounded-lg flex items-center gap-space-xs">
                 <span class="material-symbols-outlined text-primary text-[18px]">info</span>
                 <span class="font-body-sm text-[11px] text-on-surface-variant">
-                  No iOS (iPhone): Abra no Safari &gt; Compartilhar &gt; 'Adicionar à Tela de Início'.
+                  Compatível com dispositivos <%= meta.androidVersion %>.
                 </span>
               </div>
             </div>
@@ -883,35 +883,7 @@
         </div>
       </section>
 
-      <section class="w-full bg-surface-container-lowest py-8 sm:py-space-xl lg:py-24 px-4 sm:px-6 lg:px-12 border-t border-white/5 scroll-mt-20" id="depoimentos-section">
-        <div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
-          <div class="text-center max-w-2xl mx-auto flex flex-col gap-space-xs">
-            <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">COMUNIDADE BLESSED</span>
-            <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">O que dizem os faixas pretas e atletas</h2>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
-            <% testimonials.forEach(function(item) { %>
-              <div class="scroll-reveal flex flex-col justify-between p-space-lg bg-surface-container rounded-2xl shadow-sm border border-white/5">
-                <p class="font-body-md text-body-md text-on-surface-variant italic mb-space-md">
-                  "<%= item.quote %>"
-                </p>
-                <div class="flex items-center gap-space-sm">
-                  <div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center <%= item.colorClass %> font-bold">
-                    <%= item.initials %>
-                  </div>
-                  <div class="flex flex-col">
-                    <span class="font-label-lg text-label-lg font-bold text-on-surface"><%= item.name %></span>
-                    <span class="font-body-sm text-body-sm <%= item.colorClass %>"><%= item.role %></span>
-                  </div>
-                </div>
-              </div>
-            <% }); %>
-          </div>
-        </div>
-      </section>
-
-      <section class="w-full bg-surface py-8 sm:py-space-xl lg:py-24 px-4 sm:px-6 lg:px-12 border-t border-white/5 scroll-mt-20" id="faq-section">
+      <section class="w-full bg-surface-container-lowest py-8 sm:py-space-xl lg:py-24 px-4 sm:px-6 lg:px-12 border-t border-white/5 scroll-mt-20" id="faq-section">
         <div class="max-w-4xl mx-auto flex flex-col gap-space-xl">
           <div class="text-center flex flex-col gap-space-xs">
             <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">DÚVIDAS FREQUENTES</span>
@@ -1358,7 +1330,6 @@
       'vitrine-app-section',
       'grade-horarios-section',
       'download-apk-section',
-      'depoimentos-section',
       'faq-section'
     ];
     const navLinks = document.querySelectorAll('.nav-item');

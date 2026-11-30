@@ -1,27 +1,27 @@
 const stats = [
   {
-    value: "100+",
+    value: "2 Visões",
     colorClass: "text-primary",
-    title: "Atletas & Alunos",
-    subtitle: "Conectados diariamente no dojo",
+    title: "Aluno & Professor",
+    subtitle: "Experiências dedicadas no mesmo app",
   },
   {
-    value: "99.4%",
+    value: "3 Modos",
     colorClass: "text-tertiary-container",
-    title: "Presenças Validadas",
-    subtitle: "Check-ins seguros via QR Code",
+    title: "Check-in no Tatame",
+    subtitle: "QR Code, 1 toque ou chamada do mestre",
   },
   {
-    value: "4.9/5 ★",
+    value: "Adulto & Kids",
     colorClass: "text-secondary",
-    title: "Avaliação Média",
-    subtitle: "Feedback de praticantes reais",
+    title: "Categorias & Turmas",
+    subtitle: "Grade, eventos e gestão por perfil",
   },
   {
-    value: "100%",
+    value: "CBJJ / IBJJF",
     colorClass: "text-on-surface",
-    title: "CBJJ / IBJJF",
-    subtitle: "Critérios de graduação e tempo",
+    title: "Graduação Oficial",
+    subtitle: "Controle de graus, faixas e tempo mínimo",
   },
 ];
 

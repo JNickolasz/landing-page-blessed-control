@@ -6,25 +6,25 @@ const simulator = {
       title: "Home do Atleta & Meta Semanal",
       badge: "ABA 01 • INÍCIO",
       description:
-        "Veja sua próxima aula do dia (Fundamentos Gi), confirme presença em 1 toque, acompanhe sua ofensiva de 5 semanas batendo a meta e seu progresso 38/50 aulas rumo ao 2º grau.",
+        "Veja sua próxima aula do dia, faça check-in ou agende sua vaga, acompanhe sua sequência de semanas batendo a meta, progresso rumo ao próximo grau e próximos eventos.",
       image: "media/screens/aluno-inicio.webp",
     },
     {
       tab: "Treinos",
       icon: "route",
-      title: "Trilha de Técnicas por Faixa",
-      badge: "ABA 02 • TREINOS",
+      title: "Trilha de Técnicas (Em Breve)",
+      badge: "ABA 02 • TREINOS (PRÓXIMA VERSÃO)",
       description:
-        "Continue de onde parou ('Knee cut - Passagem de guarda') e percorra os 8 módulos oficiais da Faixa Azul: Base e postura, Fugas, Guarda fechada, Raspagens, Passagem e Costas.",
+        "Espaço reservado na barra do app para as futuras trilhas de técnicas por faixa (atualmente marcada como 'Em breve' no aplicativo). A imagem ilustra a prévia visual planejada.",
       image: "media/screens/aluno-treinos.webp",
     },
     {
       tab: "Check-in",
       icon: "qr_code_scanner",
-      title: "Leitor QR Code Instantâneo",
+      title: "Check-in por QR Code ou 1 Toque",
       badge: "ABA 03 • CHECK-IN",
       description:
-        "Aponte a câmera para o QR Code da recepção ou tablet do tatame para validar sua presença em menos de 2 segundos, mesmo se a internet oscilar.",
+        "Folha rápida de presença que abre 30 minutos antes da aula: aponte a câmera para o QR Code da recepção ou confirme com 1 toque, conforme o modo definido pela academia.",
       image: "media/screens/aluno-qrcode.webp",
     },
     {
@@ -33,16 +33,16 @@ const simulator = {
       title: "Jornada, Radar Técnico & Conquistas",
       badge: "ABA 04 • EVOLUÇÃO",
       description:
-        "Previsão inteligente da próxima graduação, linha do tempo até a Faixa Preta, gráfico de radar dos seus fundamentos (Defesa, Raspagens, Finalizações) e medalhas desbloqueadas.",
+        "Previsão do próximo grau baseada no seu ritmo semanal, linha do tempo até a Faixa Preta, mapa de frequência no tatame, radar de fundamentos avaliados pelo professor e conquistas.",
       image: "media/screens/aluno-evolucao.webp",
     },
     {
       tab: "Perfil",
       icon: "badge",
-      title: "Carteirinha Digital & Plano Ativo",
+      title: "Carteirinha Digital & Dados do Atleta",
       badge: "ABA 05 • PERFIL",
       description:
-        "Sua credencial oficial da Blessed Academy com 386 treinos registrados, categoria de peso IBJJF (76kg Leve), status do plano Mensal Livre e alertas de aula.",
+        "Sua carteirinha digital da Blessed Academy (frente e verso com QR de matrícula), contato de emergência, horários da academia e preferências de avisos.",
       image: "media/screens/aluno-perfil.webp",
     },
   ],
@@ -53,34 +53,34 @@ const simulator = {
       title: "Painel Mestre & Frequência",
       badge: "MESTRE • INÍCIO",
       description:
-        "Abra a chamada da turma atual, monitore os 128 alunos ativos, 1.326 check-ins nos últimos 30 dias, distribuição por faixa e alertas de alunos prontos para graduar ou ausentes há +14 dias.",
+        "Abra a chamada da aula atual, acompanhe indicadores de alunos ativos e check-ins do mês, gráfico de frequência (7, 30 ou 90 dias), distribuição por faixa, alunos prontos para graduar e ausentes há +14 dias.",
       image: "media/screens/prof-dashboard.webp",
     },
     {
       tab: "Aulas",
       icon: "calendar_month",
-      title: "Grade Semanal & Ocupação ao Vivo",
+      title: "Grade Semanal & Turmas Fixas",
       badge: "MESTRE • AULAS",
       description:
-        "Gerencie as turmas do dia (Todas, Gi, No-Gi, Kids), acompanhe aulas AO VIVO no tatame e monitore a lotação de cada horário (ex: 14/24 vagas no Tatame 2).",
+        "Gerencie as aulas da semana com filtros por modalidade (Todas, Gi, No-Gi, Kids), acompanhe aulas ao vivo, ocupação por tatame e edite as turmas fixas da academia.",
       image: "media/screens/prof-grade.webp",
     },
     {
       tab: "Criar",
       icon: "add_circle",
-      title: "Cadastro Rápido de Aulas, Alunos e Avisos",
+      title: "Criação Rápida de Aulas, Eventos e Avisos",
       badge: "MESTRE • CRIAR",
       description:
-        "Crie novas turmas definindo modalidade, tatame e limite de vagas, matricule novos alunos ou envie comunicados gerais para toda a academia em segundos.",
+        "Atalho central do professor para cadastrar nova aula avulsa, nova turma fixa semanal, criar eventos da academia ou enviar comunicados segmentados aos alunos.",
       image: "media/screens/prof-nova-aula.webp",
     },
     {
       tab: "Alunos",
       icon: "groups",
-      title: "Diretório de Alunos & Filtro de Graduação",
+      title: "Diretório de Alunos, Entrada & Graduação",
       badge: "MESTRE • ALUNOS",
       description:
-        "Visualize todos os 128 alunos (86 Adultos e 42 Kids) separados por cor de faixa e filtre com 1 toque os 6 atletas que já atingiram a meta para graduar.",
+        "Aprove pedidos de entrada na academia, busque alunos por nome, filtre por categoria (Adultos, Kids, Prontos para Graduar) ou cor de faixa e acesse a ficha técnica completa.",
       image: "media/screens/prof-alunos.webp",
     },
     {
@@ -89,7 +89,7 @@ const simulator = {
       title: "Credencial do Professor & Regras do Dojô",
       badge: "MESTRE • PERFIL",
       description:
-        "Configure os parâmetros oficiais da academia: número de aulas por grau (50 aulas), treinos mínimos por semana (2), check-in por QR Code e lembrete automático anti-evasão.",
+        "Compartilhe o código de convite da academia, exiba o QR Code de check-in da recepção e configure aprovação de entrada, exigência de agendamento, aulas por grau e avisos automáticos.",
       image: "media/screens/prof-perfil.webp",
     },
   ],

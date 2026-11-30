@@ -2,28 +2,28 @@ const faqs = [
   {
     id: "faq-1",
     question:
-      "Como baixar o APK do Blessed Control direto e não pela Google Play?",
+      "Por que baixar o APK do Blessed Control direto pelo site?",
     answer:
-      "O Blessed Control é distribuído diretamente aos alunos da Blessed Academy para garantir atualizações imediatas de treinos e recursos do tatame, sem intermediários ou atrasos de aprovação de lojas. O arquivo .apk é 100% verificado, seguro e livre de riscos.",
+      "O Blessed Control é distribuído diretamente aos alunos e professores da Blessed Academy para disponibilizar atualizações imediatas de recursos do tatame sem atrasos de aprovação em lojas. O arquivo .apk é o instalador oficial da academia para Android.",
   },
   {
     id: "faq-2",
-    question: "Como faço para usar o app no iPhone (iOS)?",
+    question: "Como funciona o cadastro e a entrada de novos alunos no app?",
     answer:
-      "Usuários de iPhone contam com o PWA (Progressive Web App). Basta abrir o link oficial da academia no navegador Safari, tocar no ícone de 'Compartilhar' e selecionar 'Adicionar à Tela de Início'. O app funcionará em tela cheia idêntico a um aplicativo nativo, com check-in e QR Code operacionais.",
+      "Ao criar sua conta no aplicativo, você informa o código da academia fornecido pela Blessed Academy (ex: BLESSED-2026), seus dados pessoais e sua faixa e graus atuais. Caso a aprovação de entrada esteja ativa, o professor recebe o pedido no painel e libera o seu acesso.",
   },
   {
     id: "faq-3",
     question:
-      "O check-in funciona se o tatame estiver sem internet no momento?",
+      "Como funciona o check-in nas aulas?",
     answer:
-      "Sim! O aplicativo possui tecnologia offline-first. O QR Code dinâmico do seu Mat Pass é validado localmente com criptografia de sessão e sincronizado automaticamente com o servidor central assim que a conexão da academia for restabelecida.",
+      "O check-in abre 30 minutos antes do início de cada aula. A academia pode configurar o check-in em três modos: leitura do QR Code exibido na recepção, confirmação com 1 toque no aplicativo ou presença marcada diretamente pelo professor na lista de chamada.",
   },
   {
     id: "faq-4",
-    question: "Como os professores ativam a 'Visão Mestre' no aplicativo?",
+    question: "Como os professores acessam o painel do mestre no aplicativo?",
     answer:
-      "A conta de professor é liberada pela diretoria da Blessed Academy. Ao fazer login com o perfil credenciado de instrutor ou faixa preta responsável, o app ativa automaticamente o painel executivo com chamada em lote, controle de turmas, avisos e gestão de graduações.",
+      "O acesso é definido pelo perfil da conta autenticada no servidor. Ao entrar com uma conta credenciada como professor da Blessed Academy, o aplicativo carrega automaticamente a interface de gestão com chamada, controle de grade, aprovação de alunos, eventos, comunicados e regras de graduação.",
   },
 ];
 
