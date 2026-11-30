@@ -8,7 +8,6 @@ const showcase = require("./showcase");
 const features = require("./features");
 const schedule = require("./schedule");
 const belts = require("./belts");
-const testimonials = require("./testimonials");
 const faqs = require("./faqs");
 
 const siteData = {
@@ -22,7 +21,6 @@ const siteData = {
   features,
   schedule,
   belts,
-  testimonials,
   faqs,
 };
 

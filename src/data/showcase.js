@@ -7,7 +7,7 @@ const showcase = {
       icon: "touch_app",
       title: "Início & Check-in",
       description:
-        "Presença em 1 toque na recepção, meta semanal de treinos e acompanhamento rumo ao 2º grau.",
+        "Próxima aula do dia, agendamento ou confirmação de presença, calendário semanal de treinos, progresso rumo ao próximo grau e eventos.",
       image: "media/screens/aluno-inicio.webp",
       alt: "Tela de Início e Check-in do Aluno",
     },
@@ -18,20 +18,20 @@ const showcase = {
       icon: "radar",
       title: "Evolução & Radar",
       description:
-        "Contador oficial 38/50 aulas, régua até a faixa preta, gráfico de radar de fundamentos e conquistas.",
+        "Contador de aulas para o próximo grau com previsão de data, régua até a faixa preta, frequência no tatame, radar de fundamentos e conquistas.",
       image: "media/screens/aluno-evolucao.webp",
       alt: "Tela de Evolução Técnica e Radar",
     },
     {
       id: "aluno-treinos",
-      badge: "METODOLOGIA",
+      badge: "EM BREVE",
       badgeColor: "text-secondary",
       icon: "video_library",
-      title: "Trilha de Técnicas",
+      title: "Trilha de Técnicas (Prévia)",
       description:
-        "Vídeo-aulas por graduação: módulos de Base, Fugas, Raspagens e Passagens para revisar após o treino.",
+        "Prévia visual da futura área de trilhas de estudo por graduação (atualmente exibida como 'Em breve' para uma próxima versão do app).",
       image: "media/screens/aluno-treinos.webp",
-      alt: "Trilha de Técnicas do Aluno",
+      alt: "Prévia da Trilha de Técnicas do Aluno",
     },
     {
       id: "aluno-perfil",
@@ -40,7 +40,7 @@ const showcase = {
       icon: "badge",
       title: "Credencial de Atleta",
       description:
-        "Carteirinha digital com QR Code, tempo de tatame, histórico de graus e verificação de plano ativo.",
+        "Carteirinha digital frente e verso com QR Code de matrícula, tempo de tatame, contato de emergência, dados da academia e preferências.",
       image: "media/screens/aluno-perfil.webp",
       alt: "Credencial Digital com QR Code",
     },
@@ -53,7 +53,7 @@ const showcase = {
       icon: "qr_code_scanner",
       title: "Leitura Rápida no Tatame",
       description:
-        "Modal instantâneo para escanear o QR Code da recepção ou simular leitura da turma ao vivo.",
+        "Folha de check-in para escanear o QR Code da recepção com a câmera ou confirmar presença com 1 toque na janela da aula.",
       image: "media/screens/aluno-qrcode.webp",
       alt: "Modal de Leitura de QR Code no Check-in",
     },
@@ -64,7 +64,7 @@ const showcase = {
       icon: "monitor_weight",
       title: "Peso & Emergência",
       description:
-        "Cálculo automático de categoria de peso IBJJF (ex: 76kg Leve), bio pública e contato de emergência.",
+        "Edição de dados pessoais, cálculo automático de categoria de peso IBJJF (ex: 76kg Leve), bio, Instagram e contato de emergência.",
       image: "media/screens/aluno-editar-perfil.webp",
       alt: "Edição de Perfil e Peso IBJJF do Aluno",
     },
@@ -77,7 +77,7 @@ const showcase = {
       icon: "dashboard",
       title: "Dashboard Geral",
       description:
-        "Visão global da frequência nos últimos 30 dias, distribuição de faixas no dojo e chamadas em tempo real.",
+        "Chamada da aula ao vivo, gráfico de frequência por período, distribuição de faixas, alunos prontos para graduar e alerta de ausentes.",
       image: "media/screens/prof-dashboard.webp",
       alt: "Dashboard Geral do Professor",
     },
@@ -88,7 +88,7 @@ const showcase = {
       icon: "calendar_today",
       title: "Grade & Aulas ao Vivo",
       description:
-        "Controle total de turmas Gi, No-Gi, Kids, ocupação de tatame por horário e bloqueio de limite de vagas.",
+        "Controle de turmas fixas e aulas da semana (Gi, No-Gi, Kids e Livre), ocupação por tatame e gerenciamento de vagas e lista de espera.",
       image: "media/screens/prof-grade.webp",
       alt: "Grade de Horários da Academia",
     },
@@ -97,9 +97,9 @@ const showcase = {
       badge: "GRADUAÇÃO",
       badgeColor: "text-secondary",
       icon: "workspace_premium",
-      title: "Gestão de Graduações",
+      title: "Gestão de Alunos & Faixas",
       description:
-        "Lista de alunos ativos, contagem por cor de faixa (Adulto e Kids) e filtro inteligente de prontos para graduar.",
+        "Aprovação de pedidos de entrada, busca por nome, contagem por cor de faixa (Adulto e Kids) e filtro rápido de prontos para graduar.",
       image: "media/screens/prof-alunos.webp",
       alt: "Gestão de Alunos e Faixas",
     },
@@ -110,7 +110,7 @@ const showcase = {
       icon: "campaign",
       title: "Avisos do Tatame",
       description:
-        "Disparo instantâneo de comunicados segmentados para Todos, Adultos ou Kids e responsáveis.",
+        "Disparo de comunicados para Todos, Adultos ou Kids e responsáveis, além de mensagens individuais pela ficha do aluno.",
       image: "media/screens/prof-comunicado.webp",
       alt: "Avisos e Comunicados do Dojô",
     },
@@ -118,14 +118,14 @@ const showcase = {
   professorExtras: [
     {
       id: "prof-matricula",
-      badge: "MATRÍCULA",
+      badge: "ENTRADA",
       badgeColor: "text-primary",
       icon: "person_add",
-      title: "Matrícula de Novo Aluno",
+      title: "Cadastro & Graduação Inicial",
       description:
-        "Cadastro em segundos com seleção de categoria (Adulto/Kids), idade, cor da faixa e número de graus.",
+        "Os alunos entram com o código da academia informando faixa e graus, e o professor aprova a entrada e gerencia a ficha técnica.",
       image: "media/screens/prof-matricula.webp",
-      alt: "Tela de Matrícula de Novo Aluno",
+      alt: "Tela de Cadastro de Aluno e Faixa",
     },
     {
       id: "prof-nova-aula",
@@ -134,7 +134,7 @@ const showcase = {
       icon: "add_circle",
       title: "Cadastro de Nova Aula",
       description:
-        "Criação rápida de aulas Gi, No-Gi, Kids ou Livre, definindo professor, tatame, duração e limite de vagas.",
+        "Criação de aulas avulsas ou turmas fixas semanais (Gi, No-Gi, Kids ou Livre), definindo professor, tatame, horário, duração e vagas.",
       image: "media/screens/prof-nova-aula.webp",
       alt: "Tela de Cadastro de Nova Aula",
     },
@@ -145,7 +145,7 @@ const showcase = {
       icon: "event",
       title: "Criação de Eventos",
       description:
-        "Agende cerimônias de Graduação, Seminários, Campeonatos e Festivais Kids com confirmação de presença.",
+        "Agende cerimônias de Graduação, Seminários, Campeonatos e eventos Kids com lista de confirmação de presença dos alunos.",
       image: "media/screens/prof-novo-evento.webp",
       alt: "Tela de Cadastro de Novo Evento",
     },
@@ -156,20 +156,20 @@ const showcase = {
       icon: "tune",
       title: "Regras da Academia",
       description:
-        "Credencial do professor e definição das regras de aulas por grau, frequência mínima e lembretes automáticos.",
+        "Credencial do professor, código de convite, QR Code da recepção, regras de entrada, modo de check-in, aulas por grau e avisos.",
       image: "media/screens/prof-perfil.webp",
       alt: "Perfil do Professor e Regras de Graduação",
     },
     {
       id: "prof-editar-perfil",
-      badge: "CREDENCIAL",
+      badge: "PERFIL PÚBLICO",
       badgeColor: "text-tertiary",
       icon: "manage_accounts",
-      title: "Dados do Mestre & Filiação",
+      title: "Dados Públicos do Professor",
       description:
-        "Atualização de registro CBJJ/IBJJF, graduação de faixa preta, unidade sede e credenciais de liderança.",
+        "Edição do nome exibido, bio de apresentação para os alunos, telefone de contato e perfil do Instagram.",
       image: "media/screens/prof-editar-perfil.webp",
-      alt: "Edição de Perfil e Credencial do Professor",
+      alt: "Edição de Perfil do Professor",
     },
   ],
 };

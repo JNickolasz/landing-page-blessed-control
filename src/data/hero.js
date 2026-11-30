@@ -3,7 +3,7 @@ const hero = {
   titlePrefix: "Sua evolução no Jiu-Jitsu agora no",
   titleHighlight: "Blessed Control.",
   subtitle:
-    "Check-in rápido no tatame, acompanhamento de graduação e graus em tempo real, diário de técnicas e gestão completa para professores e atletas de alta performance.",
+    "Check-in no tatame via QR Code ou 1 toque, acompanhamento de graduação e graus no padrão CBJJ/IBJJF, agenda de aulas e gestão completa para professores e alunos da Blessed Academy.",
   mockups: {
     professor: {
       image: "media/screens/prof-dashboard.webp",
@@ -22,8 +22,8 @@ const hero = {
     {
       icon: "verified_user",
       colorClass: "text-primary",
-      title: "APK Seguro & PWA",
-      subtitle: "Android & iOS Safari",
+      title: "APK Oficial Android",
+      subtitle: "Download direto verificado",
     },
     {
       icon: "sports_martial_arts",
@@ -34,8 +34,8 @@ const hero = {
     {
       icon: "bolt",
       colorClass: "text-tertiary-container",
-      title: "Check-in Imediato",
-      subtitle: "Em menos de 2 seg",
+      title: "Check-in no Tatame",
+      subtitle: "QR Code, 1 toque ou chamada",
     },
   ],
 };
